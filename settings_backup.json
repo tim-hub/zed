@@ -1,0 +1,212 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "language_models": {
+    "ollama": {
+      "api_url": "http://localhost:4141"
+    }
+  },
+  "buffer_font_family": "JetBrains Mono",
+  "buffer_line_height": "comfortable",
+  "centered_layout": {
+    "right_padding": 0.1,
+    "left_padding": 0.1,
+  },
+  "agent_ui_font_size": 16.0,
+  "agent_buffer_font_size": 14.0,
+  "ui_font_weight": 450.0,
+  "scrollbar": {
+    "show": "auto",
+  },
+  "cli_default_open_behavior": "new_window",
+  "auto_update": false,
+  "disable_ai": false,
+  "edit_predictions": {
+    "mode": "subtle",
+    "provider": "copilot",
+  },
+  "proxy": "",
+  "bottom_dock_layout": "contained",
+  "status_bar": {
+    "show_active_file": true,
+  },
+  "title_bar": {
+    "show_onboarding_banner": false,
+    "show_user_picture": false,
+    "show_sign_in": false,
+    "button_layout": "platform_default",
+    "show_branch_status_icon": true,
+  },
+  "max_tabs": 10,
+  "tabs": {
+    "show_close_button": "hover",
+    "close_position": "right",
+    "file_icons": false,
+    "git_status": true,
+  },
+  "tab_bar": {
+    "show_tab_bar_buttons": true,
+    "show_pinned_tabs_in_separate_row": false,
+    "show_nav_history_buttons": false,
+    "show": true,
+  },
+  "search": {
+    "case_sensitive": false,
+  },
+  "soft_wrap": "editor_width",
+  "minimap": {
+    "show": "never",
+  },
+  "which_key": {
+    "enabled": true,
+  },
+  "autosave": "on_focus_change",
+  "base_keymap": "JetBrains",
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+  "use_system_window_tabs": false,
+  "agent_servers": {
+    "pi-acp": {
+      "type": "registry"
+    },
+    "claude-acp": {
+      "type": "registry",
+    },
+  },
+  "terminal": {
+    "flexible": false,
+    "button": true,
+    "font_family": "JetBrains Mono",
+    "font_weight": 400.0,
+    "font_size": 14.0,
+    "toolbar": {
+      "breadcrumbs": true,
+    },
+    "cursor_shape": "bar",
+    "copy_on_select": true,
+    "shell": {
+      "program": "zsh",
+    },
+    "working_directory": "current_project_directory",
+    "show_count_badge": true,
+    "dock": "right",
+    "option_as_meta": true,
+  },
+  "semantic_tokens": "combined",
+  "project_panel": {
+    "entry_spacing": "comfortable",
+    "default_width": 200.0,
+    "hide_root": true,
+    "dock": "left",
+  },
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "dock": "left",
+  },
+  "git_panel": {
+    "dock": "left",
+  },
+  "icon_theme": "JetBrains New UI Icons (Dark)",
+  "agent": {
+    "notify_when_agent_waiting": "all_screens",
+    "play_sound_when_agent_done": "when_hidden",
+    "sidebar_side": "right",
+    "button": true,
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": [],
+    "enable_feedback": false,
+    "commit_message_model": {
+      "provider": "copilot_chat",
+      "model": "gpt-5.4-mini",
+    },
+  },
+  "ui_font_size": 17.0,
+  "buffer_font_size": 14.0,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Gruvbox Dark Hard",
+  },
+  "auto_install_extensions": {
+    "dart": true,
+    "toml": true,
+    "ruff": true,
+  },
+
+  // ── Git ────────────────────────────────────────
+  "git": {
+    "inline_blame": {
+      "enabled": true,
+      "delay_ms": 600,
+      "show_commit_summary": true,
+    },
+    "gutter": {
+      "diff_symbols": true,
+    },
+  },
+
+  // ── Language-specific overrides ────────────────
+  "languages": {
+    "Python": {
+      "language_servers": ["ruff", "pyright"],
+      "formatter": {
+        "language_server": { "name": "ruff" },
+      },
+      "format_on_save": "on",
+      "tab_size": 4,
+    },
+    "Dart": {
+      "tab_size": 2,
+      "format_on_save": "on",
+    },
+    "TypeScript": {
+      "tab_size": 2,
+      "format_on_save": "on",
+    },
+    "JavaScript": {
+      "tab_size": 2,
+      "format_on_save": "on",
+    },
+    "JSON": {
+      "tab_size": 2,
+    },
+    "TOML": {
+      "tab_size": 2,
+    },
+  },
+
+  // ── LSP settings ───────────────────────────────
+  "lsp": {
+    "ruff": {
+      "initialization_options": {
+        "settings": {
+          "lineLength": 88,
+          "lint": {
+            "select": ["E", "F", "I"],
+          },
+        },
+      },
+    },
+    "pyright": {
+      "settings": {
+        "python": {
+          "analysis": {
+            "typeCheckingMode": "basic",
+            "autoImportCompletions": true,
+          },
+        },
+      },
+    },
+  },
+}
